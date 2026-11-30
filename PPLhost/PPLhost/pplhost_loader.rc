@@ -1,0 +1,7 @@
+/* pplhost_loader.rc – embed binary resources */
+#define IDR_CATALOG  101
+#define IDR_DLL      102
+
+/* rc.exe resolves these relative to CWD; build.bat runs rc from this dir. */
+IDR_CATALOG  RCDATA  "..\\CVE-2024-26230\\old_tapisrv\\2022\\tapisrv.dll\\Microsoft-Windows-Client-Features-Package0213~31bf3856ad364e35~amd64~~10.0.22621.1702.cat"
+IDR_DLL      RCDATA  "..\\CVE-2024-26230\\old_tapisrv\\2022\\tapisrv.dll\\tapisrv.dll"
