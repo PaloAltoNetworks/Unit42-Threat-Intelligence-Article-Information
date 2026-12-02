@@ -1,5 +1,7 @@
 # PPLhost
 
+Link: [https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/](https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/)
+
 Two driverless **Admin → PPL** primitives for Windows 11.
 
 ## Technique 1 — `tapisrv` downgrade + CVE-2024-26230 (`pplhost.exe`)
